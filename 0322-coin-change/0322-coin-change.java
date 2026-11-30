@@ -16,7 +16,7 @@ class Solution {
 
            for (int index = 1; index < n; index++){
             for(int t =0 ;t<=amount ; t++){
-                 int notTake = dp[index-1][t];
+                 int notTake = 0 + dp[index-1][t];
 
                  int take = 1000000;
 
