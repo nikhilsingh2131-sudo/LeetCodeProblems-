@@ -6,11 +6,10 @@ class Solution {
             int num =i;
             int count =0;
            
-
-           while(num!=0){
-             num = num & (num - 1);
-             count ++;
-           }
+            while (num != 0) {
+             count += (num & 1);
+                 num >>>= 1;
+          }
 
            ans[i] = count ;
         }
