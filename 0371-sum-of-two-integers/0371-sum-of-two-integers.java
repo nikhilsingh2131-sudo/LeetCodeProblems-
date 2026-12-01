@@ -1,15 +1,14 @@
 class Solution {
     public int getSum(int a, int b) {
 
-        while(b!=0){
-            int carry =(a&b)<<1;
+        while (b != 0) {
+            int sum = a ^ b;
+            int carry = (a & b) << 1;
 
-            a = a^b;
-
+            a = sum;
             b = carry;
         }
 
         return a;
-        
     }
 }
