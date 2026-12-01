@@ -4,12 +4,14 @@ class Solution {
 
         int ans =0;
 
-        for(int price : prices){
-            int profit = price - min ; 
+        for(int i =0  ; i< prices.length ; i++){
+           int profit = prices[i]-min;
 
-            min = Math.min(min,price);
-            ans = Math.max(profit  , ans);
+           min = Math.min(prices[i] , min);
+           ans = Math.max(ans , profit);
         }
+
         return ans;
+        
     }
 }
