@@ -381,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0766-toeplitz-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0766-toeplitz-matrix) |
+| [0806-number-of-lines-to-write-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0806-number-of-lines-to-write-string) |
 | [0835-image-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0860-lemonade-change) |
@@ -760,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0796-rotate-string) |
+| [0806-number-of-lines-to-write-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0806-number-of-lines-to-write-string) |
 | [0844-backspace-string-compare](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0856-score-of-parentheses) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0884-uncommon-words-from-two-sentences) |
