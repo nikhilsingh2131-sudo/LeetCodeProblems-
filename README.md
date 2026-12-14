@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0680-valid-palindrome-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0680-valid-palindrome-ii) |
+| [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0905-sort-array-by-parity) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0766-toeplitz-matrix) |
 | [0806-number-of-lines-to-write-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0806-number-of-lines-to-write-string) |
 | [0812-largest-triangle-area](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0812-largest-triangle-area) |
+| [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0860-lemonade-change) |
@@ -1162,6 +1164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1034-coloring-a-border) |
@@ -1396,6 +1399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0476-number-complement](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0477-total-hamming-distance) |
+| [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
@@ -1437,6 +1441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0498-diagonal-traverse) |
 | [0682-baseball-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0735-asteroid-collision) |
+| [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0844-backspace-string-compare) |
 | [1260-shift-2d-grid](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1260-shift-2d-grid) |
 | [1920-build-array-from-permutation](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1920-build-array-from-permutation) |
