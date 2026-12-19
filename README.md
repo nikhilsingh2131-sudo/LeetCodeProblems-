@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0455-assign-cookies) |
 | [0475-heaters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0475-heaters) |
+| [0524-longest-word-in-dictionary-through-deleting](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0541-reverse-string-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0567-permutation-in-string) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0517-super-washing-machines](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0517-super-washing-machines) |
 | [0518-coin-change-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0523-continuous-subarray-sum) |
+| [0524-longest-word-in-dictionary-through-deleting](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0529-minesweeper](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0529-minesweeper) |
 | [0546-remove-boxes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0546-remove-boxes) |
 | [0560-subarray-sum-equals-k](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0560-subarray-sum-equals-k) |
@@ -660,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0475-heaters) |
 | [0506-relative-ranks](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0506-relative-ranks) |
+| [0524-longest-word-in-dictionary-through-deleting](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0561-array-partition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0594-longest-harmonious-subsequence) |
 | [0611-valid-triangle-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0611-valid-triangle-number) |
@@ -837,6 +840,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0521-longest-uncommon-subsequence-i) |
+| [0524-longest-word-in-dictionary-through-deleting](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0541-reverse-string-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0541-reverse-string-ii) |
 | [0551-student-attendance-record-i](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0557-reverse-words-in-a-string-iii) |
