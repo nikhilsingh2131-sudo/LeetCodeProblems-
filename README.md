@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0313-super-ugly-number) |
 | [0326-power-of-three](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0326-power-of-three) |
+| [0335-self-crossing](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0371-sum-of-two-integers) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0334-increasing-triplet-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0334-increasing-triplet-subsequence) |
+| [0335-self-crossing](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0335-self-crossing) |
 | [0336-palindrome-pairs](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0336-palindrome-pairs) |
 | [0347-top-k-frequent-elements](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -2124,6 +2126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0335-self-crossing](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0335-self-crossing) |
 | [0812-largest-triangle-area](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0883-projection-area-of-3d-shapes) |
