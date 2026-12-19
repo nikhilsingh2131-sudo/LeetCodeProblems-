@@ -424,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0766-toeplitz-matrix) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0778-swim-in-rising-water) |
 | [0781-rabbits-in-forest](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0781-rabbits-in-forest) |
+| [0794-valid-tic-tac-toe-state](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0794-valid-tic-tac-toe-state) |
 | [0806-number-of-lines-to-write-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0806-number-of-lines-to-write-string) |
 | [0812-largest-triangle-area](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0812-largest-triangle-area) |
 | [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
@@ -1276,6 +1277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0766-toeplitz-matrix) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0778-swim-in-rising-water) |
+| [0794-valid-tic-tac-toe-state](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0794-valid-tic-tac-toe-state) |
 | [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0835-image-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0883-projection-area-of-3d-shapes) |
