@@ -342,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0283-move-zeroes) |
+| [0284-peeking-iterator](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0303-range-sum-query-immutable) |
@@ -1080,6 +1081,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0232-implement-queue-using-stacks) |
+| [0284-peeking-iterator](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0284-peeking-iterator) |
 | [0295-find-median-from-data-stream](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0303-range-sum-query-immutable) |
@@ -2044,6 +2046,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0284-peeking-iterator) |
 ## Bubble Sort
 |  |
 | ------- |
