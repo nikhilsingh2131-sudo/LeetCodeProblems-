@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0594-longest-harmonious-subsequence) |
 | [0621-task-scheduler](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0621-task-scheduler) |
+| [0648-replace-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0648-replace-words) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0692-top-k-frequent-words) |
 | [0697-degree-of-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0697-degree-of-an-array) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0638-shopping-offers) |
 | [0643-maximum-average-subarray-i](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0643-maximum-average-subarray-i) |
 | [0646-maximum-length-of-pair-chain](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0646-maximum-length-of-pair-chain) |
+| [0648-replace-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0648-replace-words) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0682-baseball-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0692-top-k-frequent-words) |
@@ -829,6 +831,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0567-permutation-in-string) |
+| [0648-replace-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0648-replace-words) |
 | [0649-dota2-senate](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0680-valid-palindrome-ii) |
@@ -1797,6 +1800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0208-implement-trie-prefix-tree) |
 | [0336-palindrome-pairs](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0336-palindrome-pairs) |
+| [0648-replace-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0648-replace-words) |
 | [0692-top-k-frequent-words](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0692-top-k-frequent-words) |
 | [1268-search-suggestions-system](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1268-search-suggestions-system) |
 | [1938-maximum-genetic-difference-query](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1938-maximum-genetic-difference-query) |
