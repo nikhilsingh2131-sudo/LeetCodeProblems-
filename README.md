@@ -426,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0781-rabbits-in-forest) |
 | [0794-valid-tic-tac-toe-state](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0794-valid-tic-tac-toe-state) |
 | [0806-number-of-lines-to-write-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0806-number-of-lines-to-write-string) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0812-largest-triangle-area](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0812-largest-triangle-area) |
 | [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0835-image-overlap) |
@@ -1046,6 +1047,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0680-valid-palindrome-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0781-rabbits-in-forest](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0781-rabbits-in-forest) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0846-hand-of-straights](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -1278,6 +1280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0766-toeplitz-matrix) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0778-swim-in-rising-water) |
 | [0794-valid-tic-tac-toe-state](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0794-valid-tic-tac-toe-state) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0835-image-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0883-projection-area-of-3d-shapes) |
