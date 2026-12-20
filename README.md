@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0384-shuffle-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0384-shuffle-an-array) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0415-add-strings) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0368-largest-divisible-subset) |
 | [0377-combination-sum-iv](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0377-combination-sum-iv) |
 | [0380-insert-delete-getrandom-o1](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0384-shuffle-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0384-shuffle-an-array) |
 | [0399-evaluate-division](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0399-evaluate-division) |
 | [0410-split-array-largest-sum](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0414-third-maximum-number) |
@@ -1152,6 +1154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0304-range-sum-query-2d-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0307-range-sum-query-mutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0384-shuffle-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0384-shuffle-an-array) |
 | [0933-number-of-recent-calls](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0933-number-of-recent-calls) |
 | [0981-time-based-key-value-store](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0981-time-based-key-value-store) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1926,6 +1929,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0384-shuffle-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0384-shuffle-an-array) |
 ## Bracket Sequences
 |  |
 | ------- |
