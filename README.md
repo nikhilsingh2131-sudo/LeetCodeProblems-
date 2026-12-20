@@ -379,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0380-insert-delete-getrandom-o1](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0384-shuffle-an-array) |
 | [0399-evaluate-division](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0399-evaluate-division) |
+| [0403-frog-jump](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0414-third-maximum-number) |
 | [0417-pacific-atlantic-water-flow](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0417-pacific-atlantic-water-flow) |
@@ -1412,6 +1413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0368-largest-divisible-subset) |
 | [0377-combination-sum-iv](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0392-is-subsequence) |
+| [0403-frog-jump](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0486-predict-the-winner) |
