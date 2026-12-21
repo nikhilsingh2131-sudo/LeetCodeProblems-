@@ -1,6 +1,5 @@
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-
         Set<Integer> set = new HashSet<>();
 
         for(int num : nums){
@@ -10,6 +9,7 @@ class Solution {
 
             set.add(num);
         }
+        
         return false;
     }
 }
