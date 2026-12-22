@@ -1006,6 +1006,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0778-swim-in-rising-water) |
+| [0886-possible-bipartition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1254-number-of-closed-islands) |
@@ -1282,6 +1283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0778-swim-in-rising-water) |
 | [0841-keys-and-rooms](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0886-possible-bipartition) |
 | [0993-cousins-in-binary-tree](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1034-coloring-a-border) |
@@ -1375,6 +1377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0841-keys-and-rooms) |
+| [0886-possible-bipartition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0997-find-the-town-judge](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0997-find-the-town-judge) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1042-flower-planting-with-no-adjacent) |
@@ -1553,6 +1556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0778-swim-in-rising-water) |
 | [0841-keys-and-rooms](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0872-leaf-similar-trees) |
+| [0886-possible-bipartition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0993-cousins-in-binary-tree](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0993-cousins-in-binary-tree) |
 | [1034-coloring-a-border](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1034-coloring-a-border) |
@@ -2183,6 +2187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bipartite Graph
 |  |
 | ------- |
+| [0886-possible-bipartition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Brainteaser
 |  |
@@ -2221,6 +2226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Coloring
 |  |
 | ------- |
+| [0886-possible-bipartition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0886-possible-bipartition) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Tournament Sort
 |  |
