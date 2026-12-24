@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0292-nim-game) |
 | [0313-super-ugly-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0326-power-of-three) |
 | [0335-self-crossing](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0342-power-of-four) |
@@ -2209,6 +2210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
