@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0204-count-primes) |
@@ -852,6 +853,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0171-excel-sheet-column-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0257-binary-tree-paths) |
