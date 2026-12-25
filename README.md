@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0781-rabbits-in-forest) |
 | [0846-hand-of-straights](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0846-hand-of-straights) |
+| [0859-buddy-strings](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0888-fair-candy-swap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -903,6 +904,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0824-goat-latin](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0824-goat-latin) |
 | [0844-backspace-string-compare](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0856-score-of-parentheses) |
+| [0859-buddy-strings](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
