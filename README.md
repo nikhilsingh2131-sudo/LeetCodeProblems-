@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0917-reverse-only-letters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0922-sort-array-by-parity-ii) |
 | [0925-long-pressed-name](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0925-long-pressed-name) |
+| [1332-remove-palindromic-subsequences](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1332-remove-palindromic-subsequences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -933,6 +934,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1268-search-suggestions-system](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1268-search-suggestions-system) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
+| [1332-remove-palindromic-subsequences](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1332-remove-palindromic-subsequences) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
