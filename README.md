@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0905-sort-array-by-parity) |
 | [0917-reverse-only-letters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0922-sort-array-by-parity-ii) |
+| [0925-long-pressed-name](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0925-long-pressed-name) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -908,6 +909,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0917-reverse-only-letters](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0925-long-pressed-name](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0925-long-pressed-name) |
 | [0929-unique-email-addresses](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0929-unique-email-addresses) |
 | [0940-distinct-subsequences-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0940-distinct-subsequences-ii) |
 | [0944-delete-columns-to-make-sorted](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0944-delete-columns-to-make-sorted) |
