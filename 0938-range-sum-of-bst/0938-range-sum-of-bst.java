@@ -24,10 +24,10 @@ class Solution {
        sum(root , low , high) ;
 
        return ans;
-    }public int sum(TreeNode root , int low , int high){
+    }public void sum(TreeNode root , int low , int high){
 
         if(root == null){
-            return ans;
+            return ;
         }
 
         if(root.val>=low && root.val<=high){
@@ -37,7 +37,7 @@ class Solution {
         sum(root.right, low, high);
 
 
-        return ans ;
+        
 
     }
 }
