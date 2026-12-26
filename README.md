@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0976-largest-perimeter-triangle](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0976-largest-perimeter-triangle) |
 | [1017-convert-to-base-2](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1017-convert-to-base-2) |
+| [1037-valid-boomerang](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1037-valid-boomerang) |
 | [1137-n-th-tribonacci-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -500,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1019-next-greater-node-in-linked-list) |
 | [1034-coloring-a-border](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1034-coloring-a-border) |
+| [1037-valid-boomerang](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -2248,6 +2250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0892-surface-area-of-3d-shapes) |
+| [1037-valid-boomerang](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1037-valid-boomerang) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Bipartite Graph
 |  |
