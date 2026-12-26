@@ -18,20 +18,21 @@ class Node {
 */
 
 class Solution {
+    List<Integer>ans = new ArrayList<>();
+
     public List<Integer> postorder(Node root) {
-        List<Integer>  ans = new ArrayList<>();
-        dfs(root , ans);
-        return ans;
         
-    }private void dfs(Node root , List<Integer> ans){
-        if(root==null){
-            return;
+        if(root == null){
+            return ans  ;
         }
 
         for(Node child : root.children){
-            dfs(child ,ans);
+            postorder(child);
         }
 
         ans.add(root.val);
+
+        return ans;
+        
     }
 }
