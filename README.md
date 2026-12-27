@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0523-continuous-subarray-sum) |
+| [0537-complex-number-multiplication](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0537-complex-number-multiplication) |
 | [0598-range-addition-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0672-bulb-switcher-ii) |
@@ -908,6 +909,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0537-complex-number-multiplication](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0537-complex-number-multiplication) |
 | [0541-reverse-string-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0541-reverse-string-ii) |
 | [0551-student-attendance-record-i](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -1715,6 +1717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0498-diagonal-traverse) |
+| [0537-complex-number-multiplication](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0537-complex-number-multiplication) |
 | [0682-baseball-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0832-flipping-an-image) |
