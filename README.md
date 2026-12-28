@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0523-continuous-subarray-sum) |
 | [0537-complex-number-multiplication](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0537-complex-number-multiplication) |
+| [0553-optimal-division](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0553-optimal-division) |
 | [0598-range-addition-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0672-bulb-switcher-ii) |
@@ -440,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0529-minesweeper](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0529-minesweeper) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0546-remove-boxes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0546-remove-boxes) |
+| [0553-optimal-division](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0553-optimal-division) |
 | [0560-subarray-sum-equals-k](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0561-array-partition) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -1526,6 +1528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0518-coin-change-ii) |
 | [0546-remove-boxes](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0546-remove-boxes) |
+| [0553-optimal-division](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0553-optimal-division) |
 | [0638-shopping-offers](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0638-shopping-offers) |
 | [0646-maximum-length-of-pair-chain](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0678-valid-parenthesis-string) |
