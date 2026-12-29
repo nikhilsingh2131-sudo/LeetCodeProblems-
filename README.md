@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0976-largest-perimeter-triangle](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0976-largest-perimeter-triangle) |
 | [1017-convert-to-base-2](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1017-convert-to-base-2) |
+| [1025-divisor-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1025-divisor-game) |
 | [1037-valid-boomerang](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1037-valid-boomerang) |
 | [1137-n-th-tribonacci-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1201-ugly-number-iii) |
@@ -1541,6 +1542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0813-largest-sum-of-averages](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0813-largest-sum-of-averages) |
 | [0877-stone-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0940-distinct-subsequences-ii) |
+| [1025-divisor-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1143-longest-common-subsequence) |
 | [1301-number-of-paths-with-max-score](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1301-number-of-paths-with-max-score) |
@@ -2020,6 +2022,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1025-divisor-game) |
 | [1406-stone-game-iii](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1563-stone-game-v) |
@@ -2314,10 +2317,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/nikhilsingh2131-sudo/LeetCodeProblems-/tree/master/1025-divisor-game) |
 ## Iterator
 |  |
 | ------- |
